@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Purificadores de Água Custo-Benefício problemas e soluções"
 description: "Antes e Depois: O Impacto Real de Usar um Bom Purificadores de Água Custo-Benefício problemas e soluções"
 pubDate: "2026-12-26"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-purificadores-de-agua-custo-benefic.jpg"
+heroImage: "https://images.pexels.com/photos/12788174/pexels-photo-12788174.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água"
   - "custo-benefício"

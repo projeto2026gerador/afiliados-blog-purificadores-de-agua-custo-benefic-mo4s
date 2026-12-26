@@ -2,7 +2,7 @@
 title: "Checklist Essencial: O Que Avaliar em Purificadores de Água Custo-Benefício problemas e soluções Antes de Fechar Pedido"
 description: "Checklist Essencial: O Que Avaliar em Purificadores de Água Custo-Benefício problemas e soluções Antes de Fechar Pedido"
 pubDate: "2026-12-26"
-heroImage: "/images/checklist-essencial-o-que-avaliar-em-purificadores-de-agua-custo-beneficio-probl.jpg"
+heroImage: "https://images.pexels.com/photos/36950612/pexels-photo-36950612.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "custobenefício"

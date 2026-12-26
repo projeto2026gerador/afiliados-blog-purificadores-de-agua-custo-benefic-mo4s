@@ -2,7 +2,7 @@
 title: "Testei Purificadores de Água Custo-Benefício problemas e soluções por 30 Dias: O Que Realmente Importa"
 description: "Testei Purificadores de Água Custo-Benefício problemas e soluções por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-26"
-heroImage: "/images/testei-purificadores-de-agua-custo-beneficio-problemas-e-solucoes-por-30-dias-o-.jpg"
+heroImage: "https://images.pexels.com/photos/3787025/pexels-photo-3787025.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua"
   - "custo beneficio"

@@ -2,7 +2,7 @@
 title: "Quanto Custa Purificadores de Água Custo-Benefício problemas e soluções Hoje e Onde Encontrar Mais Barato?"
 description: "Descubra tudo sobre purificadores de água com custo-benefício excepcional. Compare opções e aprenda a escolher o melhor modelo para você."
 pubDate: "2026-12-26"
-heroImage: "/images/quanto-custa-purificadores-de-agua-custo-beneficio-problemas-e-solucoes-hoje-e-o.jpg"
+heroImage: "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua"
   - "custo beneficio"

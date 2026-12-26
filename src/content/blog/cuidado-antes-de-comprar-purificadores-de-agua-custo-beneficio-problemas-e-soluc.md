@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Purificadores de Água Custo-Benefício problemas e soluções: 8 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Purificadores de Água Custo-Benefício problemas e soluções: 8 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-26"
-heroImage: "/images/cuidado-antes-de-comprar-purificadores-de-agua-custo-beneficio-problemas-e-soluc.jpg"
+heroImage: "https://images.pexels.com/photos/12621223/pexels-photo-12621223.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores"
   - "água potável"

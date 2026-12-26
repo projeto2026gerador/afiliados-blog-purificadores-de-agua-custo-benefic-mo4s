@@ -2,7 +2,7 @@
 title: "7 Recursos Indispensáveis que Todo Bom Purificadores de Água Custo-Benefício problemas e soluções Precisa Ter"
 description: "7 Recursos Indispensáveis que Todo Bom Purificadores de Água Custo-Benefício problemas e soluções Precisa Ter"
 pubDate: "2026-12-26"
-heroImage: "/images/7-recursos-indispensaveis-que-todo-bom-purificadores-de-agua-custo-beneficio-pro.jpg"
+heroImage: "https://images.pexels.com/photos/41320074/pexels-photo-41320074.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "custo-benefício"

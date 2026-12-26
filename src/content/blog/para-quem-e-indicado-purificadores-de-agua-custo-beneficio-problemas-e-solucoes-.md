@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Purificadores de Água Custo-Benefício problemas e soluções? Descubra se Serve para Você"
 description: "Para Quem É Indicado Purificadores de Água Custo-Benefício problemas e soluções? Descubra se Serve para Você"
 pubDate: "2026-12-26"
-heroImage: "/images/para-quem-e-indicado-purificadores-de-agua-custo-beneficio-problemas-e-solucoes-.jpg"
+heroImage: "https://images.pexels.com/photos/4612595/pexels-photo-4612595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "custo-benefício"

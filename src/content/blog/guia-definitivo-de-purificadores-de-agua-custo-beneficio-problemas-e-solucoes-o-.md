@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Purificadores de Água Custo-Benefício problemas e soluções: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Purificadores de Água Custo-Benefício problemas e soluções: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-definitivo-de-purificadores-de-agua-custo-beneficio-problemas-e-solucoes-o-.jpg"
+heroImage: "https://images.pexels.com/photos/4566721/pexels-photo-4566721.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "guia"
   - "definitivo"
