@@ -2,7 +2,7 @@
 title: "Iniciante em Os 3 melhores purificadores de água de 2025 guia custo benefício? Comece por Este Roteiro Simples"
 description: "Iniciante em Os 3 melhores purificadores de água de 2025 guia custo benefício? Comece por Este Roteiro Simples"
 pubDate: "2026-12-26"
-heroImage: "/images/iniciante-em-os-3-melhores-purificadores-de-agua-de-2025-guia-custo-beneficio-co.jpg"
+heroImage: "https://images.pexels.com/photos/12513494/pexels-photo-12513494.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua"
   - "comparativo modelos 2025"

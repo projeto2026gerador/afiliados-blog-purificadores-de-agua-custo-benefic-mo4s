@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Melhores purificadores de agua custo beneficio 2026: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Melhores purificadores de agua custo beneficio 2026: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-26"
-heroImage: "/images/barato-vs-premium-em-melhores-purificadores-de-agua-custo-beneficio-2026-onde-re.jpg"
+heroImage: "https://images.pexels.com/photos/34635982/pexels-photo-34635982.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "custo benefício 2026"

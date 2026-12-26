@@ -2,7 +2,7 @@
 title: "Alternativas a Purificadores de agua custo beneficio: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Purificadores de agua custo beneficio: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-26"
-heroImage: "/images/alternativas-a-purificadores-de-agua-custo-beneficio-opcoes-economicas-que-surpr.jpg"
+heroImage: "https://images.pexels.com/photos/28846857/pexels-photo-28846857.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua"
   - "alternativas economicas"

@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Os 3 melhores purificadores de água de 2025 guia custo benefício que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Os 3 melhores purificadores de água de 2025 guia custo benefício que Você Precisa Saber"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-sobre-os-3-melhores-purificadores-de-agua-de-2025-guia-custo-be.jpg"
+heroImage: "https://images.pexels.com/photos/7653312/pexels-photo-7653312.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "custo-benefício"

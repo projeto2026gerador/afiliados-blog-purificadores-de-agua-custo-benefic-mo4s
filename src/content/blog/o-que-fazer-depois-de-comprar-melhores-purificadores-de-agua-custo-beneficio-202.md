@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Melhores purificadores de agua custo beneficio 2026: Primeiros Ajustes"
 description: "O Que Fazer Depois de Comprar Melhores purificadores de agua custo beneficio 2026: Primeiros Ajustes"
 pubDate: "2026-12-26"
-heroImage: "/images/o-que-fazer-depois-de-comprar-melhores-purificadores-de-agua-custo-beneficio-202.jpg"
+heroImage: "https://images.pexels.com/photos/12513494/pexels-photo-12513494.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "custo benefício"

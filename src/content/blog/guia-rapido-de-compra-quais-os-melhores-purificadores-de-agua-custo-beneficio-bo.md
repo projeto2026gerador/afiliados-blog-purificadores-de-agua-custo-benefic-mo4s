@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Quais os melhores purificadores de água custo benefício Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Quais os melhores purificadores de água custo benefício Bom e Barato Existe?"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-rapido-de-compra-quais-os-melhores-purificadores-de-agua-custo-beneficio-bo.jpg"
+heroImage: "https://images.pexels.com/photos/7553878/pexels-photo-7553878.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "custo benefício"

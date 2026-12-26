@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Purificadores de agua custo beneficio Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Purificadores de agua custo beneficio Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-26"
-heroImage: "/images/pequenos-detalhes-em-purificadores-de-agua-custo-beneficio-que-fazem-toda-a-dife.jpg"
+heroImage: "https://images.pexels.com/photos/7298558/pexels-photo-7298558.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador água custo benefício"
   - "comprar purificador"

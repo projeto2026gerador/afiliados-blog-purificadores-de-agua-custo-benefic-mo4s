@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Melhores purificadores de agua custo beneficio 2026"
 description: "Erros de Uso que Reduzem a Vida Útil de Melhores purificadores de agua custo beneficio 2026"
 pubDate: "2026-12-26"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-melhores-purificadores-de-agua-custo-ben.jpg"
+heroImage: "https://images.pexels.com/photos/18117313/pexels-photo-18117313.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua"
   - "custo beneficio"

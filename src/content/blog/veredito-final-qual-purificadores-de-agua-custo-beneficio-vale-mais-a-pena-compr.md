@@ -2,7 +2,7 @@
 title: "Veredito Final: Qual purificadores de agua custo beneficio Vale Mais a Pena Comprar Hoje?"
 description: "Veredito Final: Qual purificadores de agua custo beneficio Vale Mais a Pena Comprar Hoje?"
 pubDate: "2026-12-26"
-heroImage: "/images/veredito-final-qual-purificadores-de-agua-custo-beneficio-vale-mais-a-pena-compr.jpg"
+heroImage: "https://images.pexels.com/photos/3787025/pexels-photo-3787025.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua"
   - "custo beneficio"

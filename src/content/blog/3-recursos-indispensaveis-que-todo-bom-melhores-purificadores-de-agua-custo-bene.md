@@ -2,7 +2,7 @@
 title: "3 Recursos Indispensáveis que Todo Bom melhores purificadores de agua custo beneficio 2026 Precisa Ter"
 description: "3 Recursos Indispensáveis que Todo Bom melhores purificadores de agua custo beneficio 2026 Precisa Ter"
 pubDate: "2026-12-26"
-heroImage: "/images/3-recursos-indispensaveis-que-todo-bom-melhores-purificadores-de-agua-custo-bene.jpg"
+heroImage: "https://images.pexels.com/photos/38335178/pexels-photo-38335178.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador-de-agua"
   - "custo-beneficio-2026"

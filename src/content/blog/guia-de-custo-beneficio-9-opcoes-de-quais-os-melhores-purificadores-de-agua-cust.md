@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 9 Opções de Quais os melhores purificadores de água custo benefício Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 9 Opções de Quais os melhores purificadores de água custo benefício Que Valem Cada Centavo"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-de-custo-beneficio-9-opcoes-de-quais-os-melhores-purificadores-de-agua-cust.jpg"
+heroImage: "https://images.pexels.com/photos/31544499/pexels-photo-31544499.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "guia"
   - "custo"

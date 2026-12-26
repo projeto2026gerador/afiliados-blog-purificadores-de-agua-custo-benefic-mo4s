@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Melhores purificadores de água custo benefício por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Melhores purificadores de água custo benefício por Muito Mais Tempo"
 pubDate: "2026-12-26"
-heroImage: "/images/dicas-praticas-para-aproveitar-melhores-purificadores-de-agua-custo-beneficio-po.jpg"
+heroImage: "https://images.pexels.com/photos/29887373/pexels-photo-29887373.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "custobenefício"

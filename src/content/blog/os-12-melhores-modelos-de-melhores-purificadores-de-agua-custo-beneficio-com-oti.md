@@ -2,7 +2,7 @@
 title: "Os 12 Melhores Modelos de Melhores purificadores de água custo benefício com Ótimo Custo-Benefício"
 description: "Os 12 Melhores Modelos de Melhores purificadores de água custo benefício com Ótimo Custo-Benefício"
 pubDate: "2026-12-26"
-heroImage: "/images/os-12-melhores-modelos-de-melhores-purificadores-de-agua-custo-beneficio-com-oti.jpg"
+heroImage: "https://images.pexels.com/photos/6111607/pexels-photo-6111607.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua"
   - "custo beneficio"

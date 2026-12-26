@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom melhores purificadores de água custo benefício"
 description: "Antes e Depois: O Impacto Real de Usar um Bom melhores purificadores de água custo benefício"
 pubDate: "2026-12-26"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-melhores-purificadores-de-agua-cust.jpg"
+heroImage: "https://images.pexels.com/photos/27490882/pexels-photo-27490882.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "custo benefício"

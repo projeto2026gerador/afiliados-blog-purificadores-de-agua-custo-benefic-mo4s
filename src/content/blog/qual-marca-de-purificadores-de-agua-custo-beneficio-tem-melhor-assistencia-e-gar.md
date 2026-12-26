@@ -2,7 +2,7 @@
 title: "Qual Marca de Purificadores de agua custo beneficio Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Purificadores de agua custo beneficio Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-26"
-heroImage: "/images/qual-marca-de-purificadores-de-agua-custo-beneficio-tem-melhor-assistencia-e-gar.jpg"
+heroImage: "https://images.pexels.com/photos/3787025/pexels-photo-3787025.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Purificador de Água"
   - "Brastemp BW15S"
