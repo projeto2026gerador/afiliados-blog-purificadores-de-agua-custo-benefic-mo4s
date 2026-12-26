@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Purificadores de Água Custo-Benefício guia de compra"
 description: "Erros de Uso que Reduzem a Vida Útil de Purificadores de Água Custo-Benefício guia de compra"
 pubDate: "2026-12-26"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-purificadores-de-agua-custo-beneficio-gu.jpg"
+heroImage: "https://images.pexels.com/photos/35627363/pexels-photo-35627363.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua"
   - "economia-domestica"

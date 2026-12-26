@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Purificadores de Água Custo-Benefício guia de compra Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Purificadores de Água Custo-Benefício guia de compra Respondidas por Especialistas"
 pubDate: "2026-12-26"
-heroImage: "/images/perguntas-frequentes-sobre-purificadores-de-agua-custo-beneficio-guia-de-compra-.jpg"
+heroImage: "https://images.pexels.com/photos/5412171/pexels-photo-5412171.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-custo-beneficio"
   - "comparativo-purificador-economia-premium"

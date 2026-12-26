@@ -2,7 +2,7 @@
 title: "Como Escolher Purificadores de Água Custo-Benefício guia de compra Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Purificadores de Água Custo-Benefício guia de compra Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-26"
-heroImage: "/images/como-escolher-purificadores-de-agua-custo-beneficio-guia-de-compra-sem-jogar-din.jpg"
+heroImage: "https://images.pexels.com/photos/26890727/pexels-photo-26890727.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "filtro d'água"
   - "purificador de águas residencial"

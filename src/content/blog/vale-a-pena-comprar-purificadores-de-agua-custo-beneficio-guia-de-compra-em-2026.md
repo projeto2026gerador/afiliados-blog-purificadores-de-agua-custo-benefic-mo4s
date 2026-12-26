@@ -2,7 +2,7 @@
 title: "Vale a Pena Comprar Purificadores de Água Custo-Benefício guia de compra em 2026? Análise Sincera"
 description: "Vale a Pena Comprar Purificadores de Água Custo-Benefício guia de compra em 2026? Análise Sincera"
 pubDate: "2026-12-26"
-heroImage: "/images/vale-a-pena-comprar-purificadores-de-agua-custo-beneficio-guia-de-compra-em-2026.jpg"
+heroImage: "https://images.pexels.com/photos/6998252/pexels-photo-6998252.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores"
   - "água filtrada"

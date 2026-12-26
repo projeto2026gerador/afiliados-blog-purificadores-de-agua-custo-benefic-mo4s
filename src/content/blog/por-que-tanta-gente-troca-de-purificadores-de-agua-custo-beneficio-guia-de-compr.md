@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Purificadores de Água Custo-Benefício guia de compra Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Purificadores de Água Custo-Benefício guia de compra Depois de Poucos Meses?"
 pubDate: "2026-12-26"
-heroImage: "/images/por-que-tanta-gente-troca-de-purificadores-de-agua-custo-beneficio-guia-de-compr.jpg"
+heroImage: "https://images.pexels.com/photos/7663972/pexels-photo-7663972.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua"
   - "custo-beneficio"

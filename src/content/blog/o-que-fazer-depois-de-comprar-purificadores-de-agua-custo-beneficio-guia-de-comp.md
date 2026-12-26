@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Purificadores de Água Custo-Benefício guia de compra: Primeiros Ajustes"
 description: "O Que Fazer Depois de Comprar Purificadores de Água Custo-Benefício guia de compra: Primeiros Ajustes"
 pubDate: "2026-12-26"
-heroImage: "/images/o-que-fazer-depois-de-comprar-purificadores-de-agua-custo-beneficio-guia-de-comp.jpg"
+heroImage: "https://images.pexels.com/photos/6127582/pexels-photo-6127582.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "primeiro uso"

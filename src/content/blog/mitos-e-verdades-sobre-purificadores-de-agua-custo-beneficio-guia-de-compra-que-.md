@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Purificadores de Água Custo-Benefício guia de compra que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Purificadores de Água Custo-Benefício guia de compra que Você Precisa Saber"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-sobre-purificadores-de-agua-custo-beneficio-guia-de-compra-que-.jpg"
+heroImage: "https://images.pexels.com/photos/30744653/pexels-photo-30744653.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador"
   - "água limpa"

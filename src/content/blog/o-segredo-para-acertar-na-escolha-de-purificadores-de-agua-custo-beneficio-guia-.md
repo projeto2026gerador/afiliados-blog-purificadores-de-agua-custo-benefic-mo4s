@@ -2,7 +2,7 @@
 title: "O Segredo para Acertar na Escolha de Purificadores de Água Custo-Benefício guia de compra Sem Depender de Vendedor"
 description: "O Segredo para Acertar na Escolha de Purificadores de Água Custo-Benefício guia de compra Sem Depender de Vendedor"
 pubDate: "2026-12-26"
-heroImage: "/images/o-segredo-para-acertar-na-escolha-de-purificadores-de-agua-custo-beneficio-guia-.jpg"
+heroImage: "https://images.pexels.com/photos/5486159/pexels-photo-5486159.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "água potável"
   - "saúde"

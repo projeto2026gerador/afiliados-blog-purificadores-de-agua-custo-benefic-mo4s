@@ -2,7 +2,7 @@
 title: "Vale Esperar Promoção para Comprar Purificadores de Água Custo-Benefício guia de compra em 2026?"
 description: "Vale Esperar Promoção para Comprar Purificadores de Água Custo-Benefício guia de compra em 2026?"
 pubDate: "2026-12-26"
-heroImage: "/images/vale-esperar-promocao-para-comprar-purificadores-de-agua-custo-beneficio-guia-de.jpg"
+heroImage: "https://images.pexels.com/photos/35167846/pexels-photo-35167846.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "custobenefício"

@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Purificadores de Água Custo-Benefício guia de compra: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Purificadores de Água Custo-Benefício guia de compra: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-26"
-heroImage: "/images/barato-vs-premium-em-purificadores-de-agua-custo-beneficio-guia-de-compra-onde-r.jpg"
+heroImage: "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "custo-benefício"
