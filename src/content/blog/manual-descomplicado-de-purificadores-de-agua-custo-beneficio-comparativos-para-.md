@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Purificadores de Água Custo-Benefício comparativos para Quem Tem Pressa"
 description: "Manual Descomplicado de Purificadores de Água Custo-Benefício comparativos para Quem Tem Pressa"
 pubDate: "2026-12-26"
-heroImage: "/images/manual-descomplicado-de-purificadores-de-agua-custo-beneficio-comparativos-para-.jpg"
+heroImage: "https://images.pexels.com/photos/5712211/pexels-photo-5712211.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água"
   - "custo benefício"

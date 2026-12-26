@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Purificadores de Água Custo-Benefício comparativos Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Purificadores de Água Custo-Benefício comparativos Nos Últimos Meses [2026]"
 pubDate: "2026-12-26"
-heroImage: "/images/tudo-que-mudou-em-purificadores-de-agua-custo-beneficio-comparativos-nos-ultimos.jpg"
+heroImage: "https://images.pexels.com/photos/7765745/pexels-photo-7765745.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tudo"
   - "mudou"

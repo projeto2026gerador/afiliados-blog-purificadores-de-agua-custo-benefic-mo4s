@@ -2,7 +2,7 @@
 title: "Como Escolher Purificadores de Água Custo-Benefício comparativos Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Purificadores de Água Custo-Benefício comparativos Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-26"
-heroImage: "/images/como-escolher-purificadores-de-agua-custo-beneficio-comparativos-sem-jogar-dinhe.jpg"
+heroImage: "https://images.pexels.com/photos/7594194/pexels-photo-7594194.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Purificador de Água"
   - "Custo-Benefício"

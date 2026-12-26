@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 5 Opções de Purificadores de Água Custo-Benefício comparativos Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 5 Opções de Purificadores de Água Custo-Benefício comparativos Que Valem Cada Centavo"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-de-custo-beneficio-5-opcoes-de-purificadores-de-agua-custo-beneficio-compar.jpg"
+heroImage: "https://images.pexels.com/photos/3787025/pexels-photo-3787025.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua"
   - "custo beneficio"

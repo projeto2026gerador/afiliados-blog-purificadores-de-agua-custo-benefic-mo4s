@@ -2,7 +2,7 @@
 title: "Os 5 Melhores Modelos de Purificadores de Água Custo-Benefício comparativos com Ótimo Custo-Benefício"
 description: "Os 5 Melhores Modelos de Purificadores de Água Custo-Benefício comparativos com Ótimo Custo-Benefício"
 pubDate: "2026-12-26"
-heroImage: "/images/os-5-melhores-modelos-de-purificadores-de-agua-custo-beneficio-comparativos-com-.jpg"
+heroImage: "https://images.pexels.com/photos/12726229/pexels-photo-12726229.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água"
   - "filtro de carvão ativado"

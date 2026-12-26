@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Purificadores de Água Custo-Benefício comparativos que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Purificadores de Água Custo-Benefício comparativos que Você Precisa Saber"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-sobre-purificadores-de-agua-custo-beneficio-comparativos-que-vo.jpg"
+heroImage: "https://images.pexels.com/photos/7298558/pexels-photo-7298558.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "custobenefício"

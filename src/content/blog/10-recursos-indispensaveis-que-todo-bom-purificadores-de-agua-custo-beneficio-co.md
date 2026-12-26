@@ -2,7 +2,7 @@
 title: "10 Recursos Indispensáveis que Todo Bom Purificadores de Água Custo-Benefício comparativos Precisa Ter"
 description: "10 Recursos Indispensáveis que Todo Bom Purificadores de Água Custo-Benefício comparativos Precisa Ter"
 pubDate: "2026-12-26"
-heroImage: "/images/10-recursos-indispensaveis-que-todo-bom-purificadores-de-agua-custo-beneficio-co.jpg"
+heroImage: "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador-de-agua"
   - "filtração-dupla"

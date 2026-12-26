@@ -2,7 +2,7 @@
 title: "Qual Marca de Purificadores de Água Custo-Benefício comparativos Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Purificadores de Água Custo-Benefício comparativos Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-26"
-heroImage: "/images/qual-marca-de-purificadores-de-agua-custo-beneficio-comparativos-tem-melhor-assi.jpg"
+heroImage: "https://images.pexels.com/photos/34635982/pexels-photo-34635982.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Purificador de Água"
   - "Assistência ao Cliente"

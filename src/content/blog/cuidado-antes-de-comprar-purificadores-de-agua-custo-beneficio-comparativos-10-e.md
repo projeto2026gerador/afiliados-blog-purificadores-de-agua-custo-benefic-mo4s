@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Purificadores de Água Custo-Benefício comparativos: 10 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Purificadores de Água Custo-Benefício comparativos: 10 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-26"
-heroImage: "/images/cuidado-antes-de-comprar-purificadores-de-agua-custo-beneficio-comparativos-10-e.jpg"
+heroImage: "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "custo-benefício"

@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Purificadores de Água Custo-Benefício comparativos: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Purificadores de Água Custo-Benefício comparativos: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-definitivo-de-purificadores-de-agua-custo-beneficio-comparativos-o-que-ning.jpg"
+heroImage: "https://images.pexels.com/photos/11827646/pexels-photo-11827646.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água"
   - "comparativo de modelos"
