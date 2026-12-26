@@ -2,7 +2,7 @@
 title: "Manutenção de Purificadores de Água Custo-Benefício como escolher: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Purificadores de Água Custo-Benefício como escolher: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-26"
-heroImage: "/images/manutencao-de-purificadores-de-agua-custo-beneficio-como-escolher-cuidados-simpl.jpg"
+heroImage: "https://images.pexels.com/photos/6097887/pexels-photo-6097887.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador"
   - "água filtrada"

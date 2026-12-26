@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Purificadores de Água Custo-Benefício como escolher para Quem Tem Pressa"
 description: "Escolher o melhor purificador de água para sua casa pode ser uma tarefa desafiadora. Neste guia completo e prático, aprenda a tomar decisões informadas sobre os modelos mais econômicos e eficientes do mercado."
 pubDate: "2026-12-26"
-heroImage: "/images/manual-descomplicado-de-purificadores-de-agua-custo-beneficio-como-escolher-para.jpg"
+heroImage: "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua"
   - "escolha do melhor purificador"

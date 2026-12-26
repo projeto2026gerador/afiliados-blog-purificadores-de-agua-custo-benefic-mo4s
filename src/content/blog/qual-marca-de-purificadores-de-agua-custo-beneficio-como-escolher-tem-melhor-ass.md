@@ -2,7 +2,7 @@
 title: "Qual Marca de Purificadores de Água Custo-Benefício como escolher Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Purificadores de Água Custo-Benefício como escolher Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-26"
-heroImage: "/images/qual-marca-de-purificadores-de-agua-custo-beneficio-como-escolher-tem-melhor-ass.jpg"
+heroImage: "https://images.pexels.com/photos/7298558/pexels-photo-7298558.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "qual"
   - "marca"

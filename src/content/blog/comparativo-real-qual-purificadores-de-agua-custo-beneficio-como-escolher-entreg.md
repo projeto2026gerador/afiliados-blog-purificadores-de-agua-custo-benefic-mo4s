@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Purificadores de Água Custo-Benefício como escolher Entrega Mais pelo Preço?"
 description: "Descubra o melhor purificador de água para seu bolso e saúde. Compare opções econômicas com premium em termos de custo-benefício."
 pubDate: "2026-12-26"
-heroImage: "/images/comparativo-real-qual-purificadores-de-agua-custo-beneficio-como-escolher-entreg.jpg"
+heroImage: "https://images.pexels.com/photos/32986718/pexels-photo-32986718.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Purificadores de Água"
   - "Comparativo Custo-Benefício"

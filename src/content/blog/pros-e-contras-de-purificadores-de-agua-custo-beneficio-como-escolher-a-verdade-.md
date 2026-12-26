@@ -2,7 +2,7 @@
 title: "Prós e Contras de Purificadores de Água Custo-Benefício como escolher: A Verdade Sem Enrolação"
 description: "Prós e Contras de Purificadores de Água Custo-Benefício como escolher: A Verdade Sem Enrolação"
 pubDate: "2026-12-26"
-heroImage: "/images/pros-e-contras-de-purificadores-de-agua-custo-beneficio-como-escolher-a-verdade-.jpg"
+heroImage: "https://images.pexels.com/photos/17601538/pexels-photo-17601538.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-custo-beneficio"
   - "eco-clear-10l-aquafresh-pro"

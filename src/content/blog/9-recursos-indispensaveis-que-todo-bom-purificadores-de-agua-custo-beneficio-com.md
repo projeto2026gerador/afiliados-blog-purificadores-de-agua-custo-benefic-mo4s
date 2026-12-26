@@ -2,7 +2,7 @@
 title: "9 Recursos Indispensáveis que Todo Bom Purificadores de Água Custo-Benefício como escolher Precisa Ter"
 description: "9 Recursos Indispensáveis que Todo Bom Purificadores de Água Custo-Benefício como escolher Precisa Ter"
 pubDate: "2026-12-26"
-heroImage: "/images/9-recursos-indispensaveis-que-todo-bom-purificadores-de-agua-custo-beneficio-com.jpg"
+heroImage: "https://images.pexels.com/photos/4741971/pexels-photo-4741971.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua"
   - "custo-beneficio"

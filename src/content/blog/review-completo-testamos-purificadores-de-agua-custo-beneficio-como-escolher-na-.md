@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Purificadores de Água Custo-Benefício como escolher na Prática — Veja o Veredito"
 description: "Descubra os melhores purificadores de água com custo-benefício em nosso review completo. Analisamos as principais opções e oferecemos dicas práticas para a sua escolha."
 pubDate: "2026-12-26"
-heroImage: "/images/review-completo-testamos-purificadores-de-agua-custo-beneficio-como-escolher-na-.jpg"
+heroImage: "https://images.pexels.com/photos/593099/pexels-photo-593099.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua"
   - "custo beneficio净水器，性价比"

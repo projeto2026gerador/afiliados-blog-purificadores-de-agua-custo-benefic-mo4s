@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Purificadores de Água Custo-Benefício como escolher Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Purificadores de Água Custo-Benefício como escolher Nos Últimos Meses [2026]"
 pubDate: "2026-12-26"
-heroImage: "/images/tudo-que-mudou-em-purificadores-de-agua-custo-beneficio-como-escolher-nos-ultimo.jpg"
+heroImage: "https://images.pexels.com/photos/3787025/pexels-photo-3787025.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua"
   - "custo beneficio"

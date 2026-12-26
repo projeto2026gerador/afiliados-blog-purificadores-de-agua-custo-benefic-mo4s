@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Purificadores de Água Custo-Benefício como escolher"
 description: "Antes e Depois: O Impacto Real de Usar um Bom Purificadores de Água Custo-Benefício como escolher"
 pubDate: "2026-12-26"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-purificadores-de-agua-custo-benefic.jpg"
+heroImage: "https://images.pexels.com/photos/11452356/pexels-photo-11452356.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-custo-beneficio"
   - "melhor-purificador-para-familia"

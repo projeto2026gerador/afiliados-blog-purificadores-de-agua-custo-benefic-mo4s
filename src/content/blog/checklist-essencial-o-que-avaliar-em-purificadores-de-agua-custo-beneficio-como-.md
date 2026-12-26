@@ -2,7 +2,7 @@
 title: "Checklist Essencial: O Que Avaliar em Purificadores de Água Custo-Benefício como escolher Antes de Fechar Pedido"
 description: "Checklist Essencial: O Que Avaliar em Purificadores de Água Custo-Benefício como escolher Antes de Fechar Pedido"
 pubDate: "2026-12-26"
-heroImage: "/images/checklist-essencial-o-que-avaliar-em-purificadores-de-agua-custo-beneficio-como-.jpg"
+heroImage: "https://images.pexels.com/photos/416322/pexels-photo-416322.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores"
   - "água filtrada"

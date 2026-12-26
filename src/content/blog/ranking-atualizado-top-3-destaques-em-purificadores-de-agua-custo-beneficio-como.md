@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 3 Destaques em Purificadores de Água Custo-Benefício como escolher"
 description: "Ranking Atualizado: Top 3 Destaques em Purificadores de Água Custo-Benefício como escolher"
 pubDate: "2026-12-26"
-heroImage: "/images/ranking-atualizado-top-3-destaques-em-purificadores-de-agua-custo-beneficio-como.jpg"
+heroImage: "https://images.pexels.com/photos/41301664/pexels-photo-41301664.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "custo-benefício"
