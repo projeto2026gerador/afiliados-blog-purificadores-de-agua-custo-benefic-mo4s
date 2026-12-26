@@ -2,7 +2,7 @@
 title: "Os 7 Melhores Modelos de Purificadores de Água Custo-Benefício dúvidas frequentes com Ótimo Custo-Benefício"
 description: "Os 7 Melhores Modelos de Purificadores de Água Custo-Benefício dúvidas frequentes com Ótimo Custo-Benefício"
 pubDate: "2026-12-26"
-heroImage: "/images/os-7-melhores-modelos-de-purificadores-de-agua-custo-beneficio-duvidas-frequente.jpg"
+heroImage: "https://images.pexels.com/photos/12621223/pexels-photo-12621223.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores"
   - "custo-benefício"

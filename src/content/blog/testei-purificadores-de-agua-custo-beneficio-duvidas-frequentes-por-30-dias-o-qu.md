@@ -2,7 +2,7 @@
 title: "Testei Purificadores de Água Custo-Benefício dúvidas frequentes por 30 Dias: O Que Realmente Importa"
 description: "Testei Purificadores de Água Custo-Benefício dúvidas frequentes por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-26"
-heroImage: "/images/testei-purificadores-de-agua-custo-beneficio-duvidas-frequentes-por-30-dias-o-qu.jpg"
+heroImage: "https://images.pexels.com/photos/7298558/pexels-photo-7298558.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água"
   - "custo-benefício"

@@ -2,7 +2,7 @@
 title: "Iniciante em Purificadores de Água Custo-Benefício dúvidas frequentes? Comece por Este Roteiro Simples"
 description: "Iniciante em Purificadores de Água Custo-Benefício dúvidas frequentes? Comece por Este Roteiro Simples"
 pubDate: "2026-12-26"
-heroImage: "/images/iniciante-em-purificadores-de-agua-custo-beneficio-duvidas-frequentes-comece-por.jpg"
+heroImage: "https://images.pexels.com/photos/10988368/pexels-photo-10988368.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "iniciante"
   - "purificadores"

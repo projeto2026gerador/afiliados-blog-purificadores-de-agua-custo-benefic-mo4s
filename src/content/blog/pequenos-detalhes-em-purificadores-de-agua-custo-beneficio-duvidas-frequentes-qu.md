@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Purificadores de Água Custo-Benefício dúvidas frequentes Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Purificadores de Água Custo-Benefício dúvidas frequentes Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-26"
-heroImage: "/images/pequenos-detalhes-em-purificadores-de-agua-custo-beneficio-duvidas-frequentes-qu.jpg"
+heroImage: "https://images.pexels.com/photos/29537621/pexels-photo-29537621.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "custo benefício"

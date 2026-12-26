@@ -2,7 +2,7 @@
 title: "Quanto Custa Purificadores de Água Custo-Benefício dúvidas frequentes Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Purificadores de Água Custo-Benefício dúvidas frequentes Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-26"
-heroImage: "/images/quanto-custa-purificadores-de-agua-custo-beneficio-duvidas-frequentes-hoje-e-ond.jpg"
+heroImage: "https://images.pexels.com/photos/6923614/pexels-photo-6923614.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água econômicos"
   - "custo-benefício purificador"

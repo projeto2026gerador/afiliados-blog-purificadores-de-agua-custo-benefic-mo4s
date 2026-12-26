@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Purificadores de Água Custo-Benefício dúvidas frequentes por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Purificadores de Água Custo-Benefício dúvidas frequentes por Muito Mais Tempo"
 pubDate: "2026-12-26"
-heroImage: "/images/dicas-praticas-para-aproveitar-purificadores-de-agua-custo-beneficio-duvidas-fre.jpg"
+heroImage: "https://images.pexels.com/photos/39010077/pexels-photo-39010077.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "economia doméstica"

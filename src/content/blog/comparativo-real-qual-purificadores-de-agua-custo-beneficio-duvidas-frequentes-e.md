@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Purificadores de Água Custo-Benefício dúvidas frequentes Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Purificadores de Água Custo-Benefício dúvidas frequentes Entrega Mais pelo Preço?"
 pubDate: "2026-12-26"
-heroImage: "/images/comparativo-real-qual-purificadores-de-agua-custo-beneficio-duvidas-frequentes-e.jpg"
+heroImage: "https://images.pexels.com/photos/10988368/pexels-photo-10988368.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua"
   - "custo benefício"

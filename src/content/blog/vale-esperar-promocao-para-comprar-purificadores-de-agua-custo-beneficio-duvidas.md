@@ -2,7 +2,7 @@
 title: "Vale Esperar Promoção para Comprar Purificadores de Água Custo-Benefício dúvidas frequentes em 2026?"
 description: "Vale Esperar Promoção para Comprar Purificadores de Água Custo-Benefício dúvidas frequentes em 2026?"
 pubDate: "2026-12-26"
-heroImage: "/images/vale-esperar-promocao-para-comprar-purificadores-de-agua-custo-beneficio-duvidas.jpg"
+heroImage: "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua"
   - "filtragem de agua"
