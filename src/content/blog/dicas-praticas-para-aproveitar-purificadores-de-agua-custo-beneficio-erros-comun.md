@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Purificadores de Água Custo-Benefício erros comuns por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Purificadores de Água Custo-Benefício erros comuns por Muito Mais Tempo"
 pubDate: "2026-12-27"
-heroImage: "/images/dicas-praticas-para-aproveitar-purificadores-de-agua-custo-beneficio-erros-comun.jpg"
+heroImage: "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua"
   - "carvao-ativado"

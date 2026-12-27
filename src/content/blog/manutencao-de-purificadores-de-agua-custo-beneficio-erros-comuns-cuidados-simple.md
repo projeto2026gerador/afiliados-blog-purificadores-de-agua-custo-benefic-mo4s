@@ -2,7 +2,7 @@
 title: "Manutenção de Purificadores de Água Custo-Benefício erros comuns: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Purificadores de Água Custo-Benefício erros comuns: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-26"
-heroImage: "/images/manutencao-de-purificadores-de-agua-custo-beneficio-erros-comuns-cuidados-simple.jpg"
+heroImage: "https://images.pexels.com/photos/6998624/pexels-photo-6998624.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "manutenção preventiva"

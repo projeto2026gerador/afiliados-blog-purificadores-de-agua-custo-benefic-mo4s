@@ -2,7 +2,7 @@
 title: "Iniciante em Purificadores de Água Custo-Benefício erros comuns? Comece por Este Roteiro Simples"
 description: "Iniciante em Purificadores de Água Custo-Benefício erros comuns? Comece por Este Roteiro Simples"
 pubDate: "2026-12-26"
-heroImage: "/images/iniciante-em-purificadores-de-agua-custo-beneficio-erros-comuns-comece-por-este-.jpg"
+heroImage: "https://images.pexels.com/photos/7298558/pexels-photo-7298558.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua"
   - "economia-domestica"

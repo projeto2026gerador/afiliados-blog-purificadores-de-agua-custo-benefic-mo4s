@@ -2,7 +2,7 @@
 title: "Os 4 Melhores Modelos de Purificadores de Água Custo-Benefício erros comuns com Ótimo Custo-Benefício"
 description: "Os 4 Melhores Modelos de Purificadores de Água Custo-Benefício erros comuns com Ótimo Custo-Benefício"
 pubDate: "2026-12-27"
-heroImage: "/images/os-4-melhores-modelos-de-purificadores-de-agua-custo-beneficio-erros-comuns-com-.jpg"
+heroImage: "https://images.pexels.com/photos/29973761/pexels-photo-29973761.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "custo-benefício"

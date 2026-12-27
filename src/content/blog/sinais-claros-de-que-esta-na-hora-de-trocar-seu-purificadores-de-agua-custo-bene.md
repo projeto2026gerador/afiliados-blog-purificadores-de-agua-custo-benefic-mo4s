@@ -2,7 +2,7 @@
 title: "Sinais Claros de que Está na Hora de Trocar Seu Purificadores de Água Custo-Benefício erros comuns"
 description: "Sinais Claros de que Está na Hora de Trocar Seu Purificadores de Água Custo-Benefício erros comuns"
 pubDate: "2026-12-27"
-heroImage: "/images/sinais-claros-de-que-esta-na-hora-de-trocar-seu-purificadores-de-agua-custo-bene.jpg"
+heroImage: "https://images.pexels.com/photos/2544476/pexels-photo-2544476.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores"
   - "água filtrada"

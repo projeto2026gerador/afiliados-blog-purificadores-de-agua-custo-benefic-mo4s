@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Purificadores de Água Custo-Benefício erros comuns Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Purificadores de Água Custo-Benefício erros comuns Bom e Barato Existe?"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-rapido-de-compra-purificadores-de-agua-custo-beneficio-erros-comuns-bom-e-b.jpg"
+heroImage: "https://images.pexels.com/photos/37097423/pexels-photo-37097423.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua"
   - "custo-beneficio"

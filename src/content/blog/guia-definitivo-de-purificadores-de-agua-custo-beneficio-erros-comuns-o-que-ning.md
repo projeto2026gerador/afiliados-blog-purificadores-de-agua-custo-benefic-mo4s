@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Purificadores de Água Custo-Benefício erros comuns: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Purificadores de Água Custo-Benefício erros comuns: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-definitivo-de-purificadores-de-agua-custo-beneficio-erros-comuns-o-que-ning.jpg"
+heroImage: "https://images.pexels.com/photos/36009004/pexels-photo-36009004.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água"
   - "filtro de água"

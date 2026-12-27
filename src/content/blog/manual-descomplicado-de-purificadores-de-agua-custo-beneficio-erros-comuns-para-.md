@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Purificadores de Água Custo-Benefício erros comuns para Quem Tem Pressa"
 description: "Manual Descomplicado de Purificadores de Água Custo-Benefício erros comuns para Quem Tem Pressa"
 pubDate: "2026-12-27"
-heroImage: "/images/manual-descomplicado-de-purificadores-de-agua-custo-beneficio-erros-comuns-para-.jpg"
+heroImage: "https://images.pexels.com/photos/6872160/pexels-photo-6872160.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Purificador"
   - "Água Pura"

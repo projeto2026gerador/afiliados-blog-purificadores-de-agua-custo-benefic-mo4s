@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 9 Destaques em Purificadores de Água Custo-Benefício erros comuns"
 description: "Ranking Atualizado: Top 9 Destaques em Purificadores de Água Custo-Benefício erros comuns"
 pubDate: "2026-12-26"
-heroImage: "/images/ranking-atualizado-top-9-destaques-em-purificadores-de-agua-custo-beneficio-erro.jpg"
+heroImage: "https://images.pexels.com/photos/6872160/pexels-photo-6872160.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador"
   - "custo-benefício"

@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Purificadores de Água Custo-Benefício erros comuns"
 description: "Antes e Depois: O Impacto Real de Usar um Bom Purificadores de Água Custo-Benefício erros comuns"
 pubDate: "2026-12-26"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-purificadores-de-agua-custo-benefic.jpg"
+heroImage: "https://images.pexels.com/photos/4756926/pexels-photo-4756926.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água"
   - "qualidade da água"

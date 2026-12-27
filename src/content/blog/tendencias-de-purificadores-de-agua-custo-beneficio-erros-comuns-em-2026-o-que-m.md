@@ -2,7 +2,7 @@
 title: "Tendências de Purificadores de Água Custo-Benefício erros comuns em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Purificadores de Água Custo-Benefício erros comuns em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-27"
-heroImage: "/images/tendencias-de-purificadores-de-agua-custo-beneficio-erros-comuns-em-2026-o-que-m.jpg"
+heroImage: "https://images.pexels.com/photos/37527406/pexels-photo-37527406.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua"
   - "custo-beneficio-2026"

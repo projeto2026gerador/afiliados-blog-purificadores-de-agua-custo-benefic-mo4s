@@ -2,7 +2,7 @@
 title: "Alternativas a Purificadores de Água Custo-Benefício erros comuns: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Purificadores de Água Custo-Benefício erros comuns: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-26"
-heroImage: "/images/alternativas-a-purificadores-de-agua-custo-beneficio-erros-comuns-opcoes-economi.jpg"
+heroImage: "https://images.pexels.com/photos/11879006/pexels-photo-11879006.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-economicos"
   - "custo-beneficio-purificador-dagua"
