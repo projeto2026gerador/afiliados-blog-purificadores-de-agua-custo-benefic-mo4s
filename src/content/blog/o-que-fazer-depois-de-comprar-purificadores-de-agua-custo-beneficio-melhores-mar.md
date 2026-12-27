@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Purificadores de Água Custo-Benefício melhores marcas: Primeiros Ajustes"
 description: "Descubra os primeiros passos necessários após comprar um purificador de água econômico e eficiente. Aprenda a fazer ajustes corretamente para obter o máximo benefício do seu novo aparelho."
 pubDate: "2026-12-27"
-heroImage: "/images/o-que-fazer-depois-de-comprar-purificadores-de-agua-custo-beneficio-melhores-mar.jpg"
+heroImage: "https://images.pexels.com/photos/19407113/pexels-photo-19407113.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua"
   - "manutencao-de-equipamentos-domesticos"

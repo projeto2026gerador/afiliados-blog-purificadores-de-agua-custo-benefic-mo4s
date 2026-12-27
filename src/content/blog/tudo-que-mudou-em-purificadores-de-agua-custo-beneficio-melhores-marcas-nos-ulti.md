@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Purificadores de Água Custo-Benefício melhores marcas Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Purificadores de Água Custo-Benefício melhores marcas Nos Últimos Meses [2026]"
 pubDate: "2026-12-27"
-heroImage: "/images/tudo-que-mudou-em-purificadores-de-agua-custo-beneficio-melhores-marcas-nos-ulti.jpg"
+heroImage: "https://images.pexels.com/photos/19578150/pexels-photo-19578150.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua"
   - "custo beneficio"

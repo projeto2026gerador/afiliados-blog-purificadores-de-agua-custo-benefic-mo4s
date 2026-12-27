@@ -2,7 +2,7 @@
 title: "Quanto Custa Purificadores de Água Custo-Benefício melhores marcas Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Purificadores de Água Custo-Benefício melhores marcas Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-27"
-heroImage: "/images/quanto-custa-purificadores-de-agua-custo-beneficio-melhores-marcas-hoje-e-onde-e.jpg"
+heroImage: "https://images.pexels.com/photos/27176108/pexels-photo-27176108.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "quanto"
   - "custa"

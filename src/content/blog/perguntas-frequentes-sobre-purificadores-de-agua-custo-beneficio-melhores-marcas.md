@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Purificadores de Água Custo-Benefício melhores marcas Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Purificadores de Água Custo-Benefício melhores marcas Respondidas por Especialistas"
 pubDate: "2026-12-27"
-heroImage: "/images/perguntas-frequentes-sobre-purificadores-de-agua-custo-beneficio-melhores-marcas.jpg"
+heroImage: "https://images.pexels.com/photos/221164/pexels-photo-221164.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores"
   - "água potável"

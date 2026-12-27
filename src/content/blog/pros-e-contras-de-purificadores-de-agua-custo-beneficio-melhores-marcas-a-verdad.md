@@ -2,7 +2,7 @@
 title: "Prós e Contras de Purificadores de Água Custo-Benefício melhores marcas: A Verdade Sem Enrolação"
 description: "Prós e Contras de Purificadores de Água Custo-Benefício melhores marcas: A Verdade Sem Enrolação"
 pubDate: "2026-12-27"
-heroImage: "/images/pros-e-contras-de-purificadores-de-agua-custo-beneficio-melhores-marcas-a-verdad.jpg"
+heroImage: "https://images.pexels.com/photos/3787025/pexels-photo-3787025.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-custo-beneficio"
   - "britania-water-care-360-pureza-total"

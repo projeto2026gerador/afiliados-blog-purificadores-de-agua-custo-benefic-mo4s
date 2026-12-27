@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Purificadores de Água Custo-Benefício melhores marcas Sem Abrir Mão da Qualidade"
 description: "Como Economizar na Compra de Purificadores de Água Custo-Benefício melhores marcas Sem Abrir Mão da Qualidade"
 pubDate: "2026-12-27"
-heroImage: "/images/como-economizar-na-compra-de-purificadores-de-agua-custo-beneficio-melhores-marc.jpg"
+heroImage: "https://images.pexels.com/photos/3787025/pexels-photo-3787025.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "custo-benefício"

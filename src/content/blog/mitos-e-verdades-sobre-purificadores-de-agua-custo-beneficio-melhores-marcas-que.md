@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Purificadores de Água Custo-Benefício melhores marcas que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Purificadores de Água Custo-Benefício melhores marcas que Você Precisa Saber"
 pubDate: "2026-12-27"
-heroImage: "/images/mitos-e-verdades-sobre-purificadores-de-agua-custo-beneficio-melhores-marcas-que.jpg"
+heroImage: "https://images.pexels.com/photos/4756926/pexels-photo-4756926.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores"
   - "água potável"

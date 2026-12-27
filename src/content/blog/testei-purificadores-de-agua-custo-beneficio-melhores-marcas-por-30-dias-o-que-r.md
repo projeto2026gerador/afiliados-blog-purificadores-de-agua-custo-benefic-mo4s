@@ -2,7 +2,7 @@
 title: "Testei Purificadores de Água Custo-Benefício melhores marcas por 30 Dias: O Que Realmente Importa"
 description: "Testei Purificadores de Água Custo-Benefício melhores marcas por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-27"
-heroImage: "/images/testei-purificadores-de-agua-custo-beneficio-melhores-marcas-por-30-dias-o-que-r.jpg"
+heroImage: "https://images.pexels.com/photos/34635982/pexels-photo-34635982.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "testei"
   - "purificadores"

@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Purificadores de Água Custo-Benefício melhores marcas Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Purificadores de Água Custo-Benefício melhores marcas Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-27"
-heroImage: "/images/pequenos-detalhes-em-purificadores-de-agua-custo-beneficio-melhores-marcas-que-f.jpg"
+heroImage: "https://images.pexels.com/photos/16280590/pexels-photo-16280590.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadoresdeagua"
   - "custobeneficio"

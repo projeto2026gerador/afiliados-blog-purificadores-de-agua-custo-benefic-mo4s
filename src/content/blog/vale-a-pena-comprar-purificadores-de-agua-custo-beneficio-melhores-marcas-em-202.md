@@ -2,7 +2,7 @@
 title: "Vale a Pena Comprar Purificadores de Água Custo-Benefício melhores marcas em 2026? Análise Sincera"
 description: "Vale a Pena Comprar Purificadores de Água Custo-Benefício melhores marcas em 2026? Análise Sincera"
 pubDate: "2026-12-27"
-heroImage: "/images/vale-a-pena-comprar-purificadores-de-agua-custo-beneficio-melhores-marcas-em-202.jpg"
+heroImage: "https://images.pexels.com/photos/6998252/pexels-photo-6998252.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua"
   - "custo-beneficio"

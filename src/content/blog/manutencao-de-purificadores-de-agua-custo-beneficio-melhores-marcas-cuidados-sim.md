@@ -2,7 +2,7 @@
 title: "Manutenção de Purificadores de Água Custo-Benefício melhores marcas: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Purificadores de Água Custo-Benefício melhores marcas: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-27"
-heroImage: "/images/manutencao-de-purificadores-de-agua-custo-beneficio-melhores-marcas-cuidados-sim.jpg"
+heroImage: "https://images.pexels.com/photos/3787025/pexels-photo-3787025.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua"
   - "manutencao economica"
