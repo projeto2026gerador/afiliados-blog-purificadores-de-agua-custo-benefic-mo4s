@@ -2,7 +2,7 @@
 title: "Prós e Contras de Purificadores de Água Custo-Benefício manutenção: A Verdade Sem Enrolação"
 description: "Prós e Contras de Purificadores de Água Custo-Benefício manutenção: A Verdade Sem Enrolação"
 pubDate: "2026-12-27"
-heroImage: "/images/pros-e-contras-de-purificadores-de-agua-custo-beneficio-manutencao-a-verdade-sem.jpg"
+heroImage: "https://images.pexels.com/photos/29309551/pexels-photo-29309551.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "pros"
   - "contras"

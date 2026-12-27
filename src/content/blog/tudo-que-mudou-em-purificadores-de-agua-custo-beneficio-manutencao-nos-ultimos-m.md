@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Purificadores de Água Custo-Benefício manutenção Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Purificadores de Água Custo-Benefício manutenção Nos Últimos Meses [2026]"
 pubDate: "2026-12-27"
-heroImage: "/images/tudo-que-mudou-em-purificadores-de-agua-custo-beneficio-manutencao-nos-ultimos-m.jpg"
+heroImage: "https://images.pexels.com/photos/12726229/pexels-photo-12726229.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "custo-benefício"

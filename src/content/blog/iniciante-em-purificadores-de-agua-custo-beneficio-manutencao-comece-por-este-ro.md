@@ -2,7 +2,7 @@
 title: "Iniciante em Purificadores de Água Custo-Benefício manutenção? Comece por Este Roteiro Simples"
 description: "Iniciante em Purificadores de Água Custo-Benefício manutenção? Comece por Este Roteiro Simples"
 pubDate: "2026-12-27"
-heroImage: "/images/iniciante-em-purificadores-de-agua-custo-beneficio-manutencao-comece-por-este-ro.jpg"
+heroImage: "https://images.pexels.com/photos/4107312/pexels-photo-4107312.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "iniciante"
   - "purificadores"

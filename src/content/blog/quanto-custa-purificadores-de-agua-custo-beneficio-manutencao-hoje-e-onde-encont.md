@@ -2,7 +2,7 @@
 title: "Quanto Custa Purificadores de Água Custo-Benefício manutenção Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Purificadores de Água Custo-Benefício manutenção Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-27"
-heroImage: "/images/quanto-custa-purificadores-de-agua-custo-beneficio-manutencao-hoje-e-onde-encont.jpg"
+heroImage: "https://images.pexels.com/photos/37043846/pexels-photo-37043846.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadoreságua"
   - "custo-benefício"

@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Purificadores de Água Custo-Benefício manutenção que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Purificadores de Água Custo-Benefício manutenção que Você Precisa Saber"
 pubDate: "2026-12-27"
-heroImage: "/images/mitos-e-verdades-sobre-purificadores-de-agua-custo-beneficio-manutencao-que-voce.jpg"
+heroImage: "https://images.pexels.com/photos/11074558/pexels-photo-11074558.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua"
   - "economia-em-casa"

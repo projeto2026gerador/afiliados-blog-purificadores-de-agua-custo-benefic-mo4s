@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Purificadores de Água Custo-Benefício manutenção? Descubra se Serve para Você"
 description: "Para Quem É Indicado Purificadores de Água Custo-Benefício manutenção? Descubra se Serve para Você"
 pubDate: "2026-12-27"
-heroImage: "/images/para-quem-e-indicado-purificadores-de-agua-custo-beneficio-manutencao-descubra-s.jpg"
+heroImage: "https://images.pexels.com/photos/32588548/pexels-photo-32588548.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua"
   - "custo beneficio"

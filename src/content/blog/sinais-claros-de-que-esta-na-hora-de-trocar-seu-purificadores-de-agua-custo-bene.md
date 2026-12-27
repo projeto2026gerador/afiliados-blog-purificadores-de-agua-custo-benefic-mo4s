@@ -2,7 +2,7 @@
 title: "Sinais Claros de que Está na Hora de Trocar Seu Purificadores de Água Custo-Benefício manutenção"
 description: "Entenda os sinais claros que indicam quando é hora de trocar seu purificador de água e conheça as melhores opções custo-benefício para sua manutenção."
 pubDate: "2026-12-27"
-heroImage: "/images/sinais-claros-de-que-esta-na-hora-de-trocar-seu-purificadores-de-agua-custo-bene.jpg"
+heroImage: "https://images.pexels.com/photos/38155171/pexels-photo-38155171.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua"
   - "custo-beneficio"

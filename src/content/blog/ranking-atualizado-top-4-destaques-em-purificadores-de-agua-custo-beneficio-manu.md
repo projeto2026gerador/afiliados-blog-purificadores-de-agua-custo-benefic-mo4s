@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 4 Destaques em Purificadores de Água Custo-Benefício manutenção"
 description: "Ranking Atualizado: Top 4 Destaques em Purificadores de Água Custo-Benefício manutenção"
 pubDate: "2026-12-27"
-heroImage: "/images/ranking-atualizado-top-4-destaques-em-purificadores-de-agua-custo-beneficio-manu.jpg"
+heroImage: "https://images.pexels.com/photos/11074558/pexels-photo-11074558.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores"
   - "água filtrada"

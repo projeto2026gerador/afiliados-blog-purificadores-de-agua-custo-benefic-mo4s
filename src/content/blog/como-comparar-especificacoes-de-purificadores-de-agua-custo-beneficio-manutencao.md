@@ -2,7 +2,7 @@
 title: "Como Comparar Especificações de Purificadores de Água Custo-Benefício manutenção Sem Confusão"
 description: "Como Comparar Especificações de Purificadores de Água Custo-Benefício manutenção Sem Confusão"
 pubDate: "2026-12-27"
-heroImage: "/images/como-comparar-especificacoes-de-purificadores-de-agua-custo-beneficio-manutencao.jpg"
+heroImage: "https://images.pexels.com/photos/33693530/pexels-photo-33693530.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "custobenefício"

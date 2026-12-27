@@ -2,7 +2,7 @@
 title: "Vale Esperar Promoção para Comprar Purificadores de Água Custo-Benefício manutenção em 2026?"
 description: "Vale Esperar Promoção para Comprar Purificadores de Água Custo-Benefício manutenção em 2026?"
 pubDate: "2026-12-27"
-heroImage: "/images/vale-esperar-promocao-para-comprar-purificadores-de-agua-custo-beneficio-manuten.jpg"
+heroImage: "https://images.pexels.com/photos/29887373/pexels-photo-29887373.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "custo-benefício manutenção 2026"

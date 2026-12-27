@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Purificadores de Água Custo-Benefício manutenção"
 description: "Erros de Uso que Reduzem a Vida Útil de Purificadores de Água Custo-Benefício manutenção"
 pubDate: "2026-12-27"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-purificadores-de-agua-custo-beneficio-ma.jpg"
+heroImage: "https://images.pexels.com/photos/4107297/pexels-photo-4107297.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "manutençãopurificadoragua"

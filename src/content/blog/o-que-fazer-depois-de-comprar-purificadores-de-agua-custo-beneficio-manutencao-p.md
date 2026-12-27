@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Purificadores de Água Custo-Benefício manutenção: Primeiros Ajustes"
 description: "O Que Fazer Depois de Comprar Purificadores de Água Custo-Benefício manutenção: Primeiros Ajustes"
 pubDate: "2026-12-27"
-heroImage: "/images/o-que-fazer-depois-de-comprar-purificadores-de-agua-custo-beneficio-manutencao-p.jpg"
+heroImage: "https://images.pexels.com/photos/37688152/pexels-photo-37688152.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água"
   - "manutenção"

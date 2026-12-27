@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Purificadores de Água Custo-Benefício manutenção Sem Abrir Mão da Qualidade"
 description: "Como Economizar na Compra de Purificadores de Água Custo-Benefício manutenção Sem Abrir Mão da Qualidade"
 pubDate: "2026-12-27"
-heroImage: "/images/como-economizar-na-compra-de-purificadores-de-agua-custo-beneficio-manutencao-se.jpg"
+heroImage: "https://images.pexels.com/photos/32588560/pexels-photo-32588560.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Purificador de água"
   - "Economia em casa"

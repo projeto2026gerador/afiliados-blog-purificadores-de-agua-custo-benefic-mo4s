@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Purificadores de Água Custo-Benefício manutenção Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Purificadores de Água Custo-Benefício manutenção Entrega Mais pelo Preço?"
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-real-qual-purificadores-de-agua-custo-beneficio-manutencao-entrega-m.jpg"
+heroImage: "https://images.pexels.com/photos/12643650/pexels-photo-12643650.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua"
   - "custo beneficio"
