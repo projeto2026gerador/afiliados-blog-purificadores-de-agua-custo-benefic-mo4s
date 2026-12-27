@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Purificadores de Água Custo-Benefício vale a pena? Descubra se Serve para Você"
 description: "Para Quem É Indicado Purificadores de Água Custo-Benefício vale a pena? Descubra se Serve para Você"
 pubDate: "2026-12-27"
-heroImage: "/images/para-quem-e-indicado-purificadores-de-agua-custo-beneficio-vale-a-pena-descubra-.jpg"
+heroImage: "https://images.pexels.com/photos/30311328/pexels-photo-30311328.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador"
   - "economia"

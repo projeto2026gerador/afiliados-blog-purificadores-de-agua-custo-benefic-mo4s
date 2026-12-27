@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Purificadores de Água Custo-Benefício vale a pena por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Purificadores de Água Custo-Benefício vale a pena por Muito Mais Tempo"
 pubDate: "2026-12-27"
-heroImage: "/images/dicas-praticas-para-aproveitar-purificadores-de-agua-custo-beneficio-vale-a-pena.jpg"
+heroImage: "https://images.pexels.com/photos/3787025/pexels-photo-3787025.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "custobenefício"

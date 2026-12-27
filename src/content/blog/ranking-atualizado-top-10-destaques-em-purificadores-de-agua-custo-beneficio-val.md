@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 10 Destaques em Purificadores de Água Custo-Benefício vale a pena"
 description: "Ranking Atualizado: Top 10 Destaques em Purificadores de Água Custo-Benefício vale a pena"
 pubDate: "2026-12-27"
-heroImage: "/images/ranking-atualizado-top-10-destaques-em-purificadores-de-agua-custo-beneficio-val.jpg"
+heroImage: "https://images.pexels.com/photos/7765745/pexels-photo-7765745.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água"
   - "custo benefício"

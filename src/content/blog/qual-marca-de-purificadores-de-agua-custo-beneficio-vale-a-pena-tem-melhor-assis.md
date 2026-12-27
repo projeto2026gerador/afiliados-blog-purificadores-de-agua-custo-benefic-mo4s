@@ -2,7 +2,7 @@
 title: "Qual Marca de Purificadores de Água Custo-Benefício vale a pena Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Purificadores de Água Custo-Benefício vale a pena Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-27"
-heroImage: "/images/qual-marca-de-purificadores-de-agua-custo-beneficio-vale-a-pena-tem-melhor-assis.jpg"
+heroImage: "https://images.pexels.com/photos/31544499/pexels-photo-31544499.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "custo-benefício"

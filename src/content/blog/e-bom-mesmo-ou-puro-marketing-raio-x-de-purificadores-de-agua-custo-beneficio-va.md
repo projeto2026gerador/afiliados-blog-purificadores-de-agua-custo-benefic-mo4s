@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Purificadores de Água Custo-Benefício vale a pena"
 description: "É Bom Mesmo ou Puro Marketing? Raio-X de Purificadores de Água Custo-Benefício vale a pena"
 pubDate: "2026-12-27"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-purificadores-de-agua-custo-beneficio-va.jpg"
+heroImage: "https://images.pexels.com/photos/12726229/pexels-photo-12726229.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água"
   - "economia doméstica"

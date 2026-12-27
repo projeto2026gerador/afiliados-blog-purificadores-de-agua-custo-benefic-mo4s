@@ -2,7 +2,7 @@
 title: "Os 7 Melhores Modelos de Purificadores de Água Custo-Benefício vale a pena com Ótimo Custo-Benefício"
 description: "Os 7 Melhores Modelos de Purificadores de Água Custo-Benefício vale a pena com Ótimo Custo-Benefício"
 pubDate: "2026-12-27"
-heroImage: "/images/os-7-melhores-modelos-de-purificadores-de-agua-custo-beneficio-vale-a-pena-com-o.jpg"
+heroImage: "https://images.pexels.com/photos/19967871/pexels-photo-19967871.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadorágua"
   - "custobenefício"

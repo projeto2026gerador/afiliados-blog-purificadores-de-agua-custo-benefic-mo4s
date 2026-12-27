@@ -2,7 +2,7 @@
 title: "Testei Purificadores de Água Custo-Benefício vale a pena por 30 Dias: O Que Realmente Importa"
 description: "Descubra os purificadores de água mais econômicos e eficientes do mercado. Testamos por 30 dias para te ajudar a tomar uma decisão informada."
 pubDate: "2026-12-27"
-heroImage: "/images/testei-purificadores-de-agua-custo-beneficio-vale-a-pena-por-30-dias-o-que-realm.jpg"
+heroImage: "https://images.pexels.com/photos/7298554/pexels-photo-7298554.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-custo-beneficio"
   - "comparativo-purificador-dagua-brasil"

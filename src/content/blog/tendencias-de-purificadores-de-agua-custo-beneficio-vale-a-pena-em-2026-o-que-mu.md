@@ -2,7 +2,7 @@
 title: "Tendências de Purificadores de Água Custo-Benefício vale a pena em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Purificadores de Água Custo-Benefício vale a pena em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-27"
-heroImage: "/images/tendencias-de-purificadores-de-agua-custo-beneficio-vale-a-pena-em-2026-o-que-mu.jpg"
+heroImage: "https://images.pexels.com/photos/19747476/pexels-photo-19747476.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores-de-agua-custo-beneficio"
   - "tendencias-purificadores-2026"

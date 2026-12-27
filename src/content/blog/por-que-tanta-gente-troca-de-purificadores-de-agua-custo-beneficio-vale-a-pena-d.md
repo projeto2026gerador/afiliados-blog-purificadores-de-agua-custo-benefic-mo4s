@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Purificadores de Água Custo-Benefício vale a pena Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Purificadores de Água Custo-Benefício vale a pena Depois de Poucos Meses?"
 pubDate: "2026-12-27"
-heroImage: "/images/por-que-tanta-gente-troca-de-purificadores-de-agua-custo-beneficio-vale-a-pena-d.jpg"
+heroImage: "https://images.pexels.com/photos/15465524/pexels-photo-15465524.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água"
   - "troca frequente"

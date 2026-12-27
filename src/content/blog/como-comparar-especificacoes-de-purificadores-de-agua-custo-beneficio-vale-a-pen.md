@@ -2,7 +2,7 @@
 title: "Como Comparar Especificações de Purificadores de Água Custo-Benefício vale a pena Sem Confusão"
 description: "Como Comparar Especificações de Purificadores de Água Custo-Benefício vale a pena Sem Confusão"
 pubDate: "2026-12-27"
-heroImage: "/images/como-comparar-especificacoes-de-purificadores-de-agua-custo-beneficio-vale-a-pen.jpg"
+heroImage: "https://images.pexels.com/photos/13421284/pexels-photo-13421284.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de agua"
   - "custo beneficio"

@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Purificadores de Água Custo-Benefício vale a pena Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Purificadores de Água Custo-Benefício vale a pena Respondidas por Especialistas"
 pubDate: "2026-12-27"
-heroImage: "/images/perguntas-frequentes-sobre-purificadores-de-agua-custo-beneficio-vale-a-pena-res.jpg"
+heroImage: "https://images.pexels.com/photos/4612595/pexels-photo-4612595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "custo benefício"

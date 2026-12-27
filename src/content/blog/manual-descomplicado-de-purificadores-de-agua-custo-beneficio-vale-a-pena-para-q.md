@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Purificadores de Água Custo-Benefício vale a pena para Quem Tem Pressa"
 description: "Manual Descomplicado de Purificadores de Água Custo-Benefício vale a pena para Quem Tem Pressa"
 pubDate: "2026-12-27"
-heroImage: "/images/manual-descomplicado-de-purificadores-de-agua-custo-beneficio-vale-a-pena-para-q.jpg"
+heroImage: "https://images.pexels.com/photos/593099/pexels-photo-593099.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador de água"
   - "custo-benefício"

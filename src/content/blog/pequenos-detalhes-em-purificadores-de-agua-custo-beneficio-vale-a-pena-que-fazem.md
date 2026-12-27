@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Purificadores de Água Custo-Benefício vale a pena Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Purificadores de Água Custo-Benefício vale a pena Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-27"
-heroImage: "/images/pequenos-detalhes-em-purificadores-de-agua-custo-beneficio-vale-a-pena-que-fazem.jpg"
+heroImage: "https://images.pexels.com/photos/9831611/pexels-photo-9831611.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de agua"
   - "custo beneficio"

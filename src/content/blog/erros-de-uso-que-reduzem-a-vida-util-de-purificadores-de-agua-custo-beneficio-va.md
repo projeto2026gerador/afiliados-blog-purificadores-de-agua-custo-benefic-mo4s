@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Purificadores de Água Custo-Benefício vale a pena"
 description: "Erros de Uso que Reduzem a Vida Útil de Purificadores de Água Custo-Benefício vale a pena"
 pubDate: "2026-12-27"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-purificadores-de-agua-custo-beneficio-va.jpg"
+heroImage: "https://images.pexels.com/photos/19281034/pexels-photo-19281034.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificador"
   - "água filtrada"

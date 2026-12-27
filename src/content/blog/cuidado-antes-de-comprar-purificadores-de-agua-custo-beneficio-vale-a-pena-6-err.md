@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Purificadores de Água Custo-Benefício vale a pena: 6 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Purificadores de Água Custo-Benefício vale a pena: 6 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-27"
-heroImage: "/images/cuidado-antes-de-comprar-purificadores-de-agua-custo-beneficio-vale-a-pena-6-err.jpg"
+heroImage: "https://images.pexels.com/photos/6998232/pexels-photo-6998232.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "purificadores de água"
   - "economia com água"

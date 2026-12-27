@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Purificadores de Água Custo-Benefício vale a pena na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Purificadores de Água Custo-Benefício vale a pena na Prática — Veja o Veredito"
 pubDate: "2026-12-27"
-heroImage: "/images/review-completo-testamos-purificadores-de-agua-custo-beneficio-vale-a-pena-na-pr.jpg"
+heroImage: "https://images.pexels.com/photos/6998252/pexels-photo-6998252.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "review"
   - "completo"
